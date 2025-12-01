@@ -23,5 +23,8 @@ public class Account {
 
 
     }
-
+        //private Variable bekommt eine public getter Methoden
+        public String getUsername(){
+        return username;
+        }
 }

@@ -15,7 +15,7 @@ public class AccountMangerBL {
 
 
         while(true){
-            System.out.println("1: Registrieren 2: Login");
+            System.out.println("1: Registrieren 2: Login 3: Alle Accounts");
             int choice = scanner.nextInt();
             scanner.nextLine();
             switch(choice){
@@ -25,6 +25,10 @@ public class AccountMangerBL {
                 case 2:
                     login();
                     break;
+                case 3:
+                    listAccounts();
+                    break;
+
 
             }
         }
@@ -56,7 +60,20 @@ public class AccountMangerBL {
     }
 
     private void login(){
-        
+
     }
+
+    private void listAccounts(){
+        System.out.println("Alle gespeicherten Accounts des Accountmanagers: ");
+
+        //Laufvariable i --> index des aktuellen Listenelements
+        for(int i = 0; i < accounts.size(); i++){
+            //hole das Element aus der Liste
+            Account a = accounts.get(i);
+            System.out.printf("%10s%n",  a.getUsername());
+        }
+    }
+
+
 
 }
